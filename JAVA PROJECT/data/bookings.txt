@@ -1,0 +1,6 @@
+6541252464|12011|CANCELLED|650.0|2026-11-19 10:05|Aarav Mehta:29:Male
+8247850846|12004|CANCELLED|2550.0|2026-11-19 10:05|Rahul Sharma:32:Male;Priya Sharma:29:Female;Aman Sharma:8:Male
+6961422418|22436|CONFIRMED|65250.0|2026-11-19 10:05|Passenger0:25:Other;Passenger1:25:Other;Passenger2:25:Other;Passenger3:25:Other;Passenger4:25:Other;Passenger5:25:Other;Passenger6:25:Other;Passenger7:25:Other;Passenger8:25:Other;Passenger9:25:Other;Passenger10:25:Other;Passenger11:25:Other;Passenger12:25:Other;Passenger13:25:Other;Passenger14:25:Other;Passenger15:25:Other;Passenger16:25:Other;Passenger17:25:Other;Passenger18:25:Other;Passenger19:25:Other;Passenger20:25:Other;Passenger21:25:Other;Passenger22:25:Other;Passenger23:25:Other;Passenger24:25:Other;Passenger25:25:Other;Passenger26:25:Other;Passenger27:25:Other;Passenger28:25:Other;Passenger29:25:Other;Passenger30:25:Other;Passenger31:25:Other;Passenger32:25:Other;Passenger33:25:Other;Passenger34:25:Other;Passenger35:25:Other;Passenger36:25:Other;Passenger37:25:Other;Passenger38:25:Other;Passenger39:25:Other;Passenger40:25:Other;Passenger41:25:Other;Passenger42:25:Other;Passenger43:25:Other;Passenger44:25:Other
+8926120546|12011|CONFIRMED|650.0|2026-11-19 10:13|NAMAN:19:Male
+8021429149|12056|CONFIRMED|420.0|2026-11-19 14:05|NAMAN:19:Male
+7431981184|12011|CONFIRMED|650.0|2026-11-19 14:05|NAMAN:19:Male
